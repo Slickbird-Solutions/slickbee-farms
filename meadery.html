@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Small-batch off-grid meadery at Slickbee Farms crafted from estate honey, orchard fruits, and wild juniper berry yeast.">
+  <title>Meadery | Slickbee Farms</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <div class="hero-banner">
+    <img
+      class="hero-banner__img"
+      src="assets/images/sbfarmsbanner.png"
+      alt="Slickbee Farms topographic honey-gold line banner with a centered bee emblem"
+      width="1772"
+      height="592"
+      fetchpriority="high"
+    >
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="index.html">
+        <span class="site-logo__mark" aria-hidden="true"></span>
+        <span>Slickbee Farms</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="menu-button__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="farmers.html">About the Farmers</a></li>
+          <li><a href="apiary-command.html">Apiary Command</a></li>
+          <li><a href="meadery.html" aria-current="page">Meadery</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main" tabindex="-1">
+    <section class="page-intro" aria-labelledby="meadery-heading">
+      <div class="page-intro__inner">
+        <span class="section-kicker">Estate Honey &amp; Wild Fermentation</span>
+        <h1 id="meadery-heading">The Meadery</h1>
+        <p>
+          Small-batch mead crafted on our 5-acre Lancaster farm using estate honey, orchard fruit, and off-grid energy.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="story-heading">
+      <div class="container mead-split">
+        <div>
+          <h2 id="story-heading" class="section-heading-rule">Story &amp; Philosophy</h2>
+          <blockquote class="callout-quote">
+            &ldquo;As two friends do, we enjoy the finer things in life after a hard day of work. We work to create a mead that everyone can enjoy using the harvest the farm provides.&rdquo;
+          </blockquote>
+          <p>
+            Every batch begins in our apiary and orchard. Instead of rushing fermentation or relying on outside utility grids, we focus on patient, small-batch brewing shaped by the forage around our hives.
+          </p>
+          <p>
+            From raw honey harvested on-site to experimental wild ferments and seasonal fruit infusions, our meadery reflects the full cycle of Slickbee Farms.
+          </p>
+        </div>
+
+        <figure class="mead-split__figure">
+          <img
+            class="mead-split__img"
+            src="assets/images/mead-brewing.jpeg"
+            alt="Beekeeper in a tan Slickbee shirt stirring golden honey in a fermentation bucket beside glass carboys with airlocks inside the off-grid container workshop"
+            width="896"
+            height="1195"
+          >
+          <figcaption class="mead-split__caption">
+            Preparing a honey must beside glass fermentation carboys in our off-grid container setup.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--surface" aria-labelledby="ingredients-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="ingredients-heading" class="section-heading-rule">Wild &amp; Estate Ingredients</h2>
+          <p class="section-lead">
+            Three core elements define how we ferment and finish every batch at Slickbee Farms.
+          </p>
+        </header>
+
+        <div class="teaser-grid">
+          <article class="card card--white">
+            <span class="card__tag">Wild Yeast</span>
+            <h3>Naturally Occurring Yeast</h3>
+            <p>
+              Exploring fermentation using naturally occurring yeast harvested from juniper berries for distinctive, farm-rooted character.
+            </p>
+          </article>
+
+          <article class="card card--white">
+            <span class="card__tag">Estate Harvest</span>
+            <h3>Orchard-to-Bottle Fruits</h3>
+            <p>
+              Incorporating fruits from the trees planted across our 5-acre property alongside our own estate honey.
+            </p>
+          </article>
+
+          <article class="card card--white">
+            <span class="card__tag">Renewable</span>
+            <h3>Off-Grid Craft</h3>
+            <p>
+              Brewed sustainably using the farm&rsquo;s 2,400W solar energy system and filtered on-site rainwater collection.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <span class="footer-location">Lancaster, TX</span>
+        <span class="footer-copy">&copy; 2026 Slickbee Farms. All rights reserved.</span>
+      </div>
+
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="farmers.html">About the Farmers</a></li>
+          <li><a href="apiary-command.html">Apiary Command</a></li>
+          <li><a href="meadery.html" aria-current="page">Meadery</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apiary Command is an upcoming indie game showcasing Slickbee Farms—from browser prototype to Steam and Google Play.">
+  <title>Apiary Command | Slickbee Farms</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <div class="hero-banner">
+    <img
+      class="hero-banner__img"
+      src="assets/images/sbfarmsbanner.png"
+      alt="Slickbee Farms topographic honey-gold line banner with a centered bee emblem"
+      width="1772"
+      height="592"
+      fetchpriority="high"
+    >
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="index.html">
+        <span class="site-logo__mark" aria-hidden="true"></span>
+        <span>Slickbee Farms</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="menu-button__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="farmers.html">About the Farmers</a></li>
+          <li><a href="apiary-command.html" aria-current="page">Apiary Command</a></li>
+          <li><a href="meadery.html">Meadery</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main" tabindex="-1">
+    <section class="game-hero section--dark" aria-labelledby="game-heading">
+      <div class="container game-hero__grid">
+        <div>
+          <span class="section-kicker">Indie Game Project</span>
+          <h1 id="game-heading">Apiary Command</h1>
+          <p class="game-hero__lead">
+            Apiary Command is an interactive game being created to market and showcase Slickbee Farms—bringing hive strategy, forage planning, and apiary life directly to players.
+          </p>
+          <div class="hero-actions hero-actions--start">
+            <a class="btn btn--accent-dark" href="#release-roadmap">Release Roadmap</a>
+            <a class="btn btn--secondary" href="#play-container">Browser Frame</a>
+          </div>
+        </div>
+
+        <div class="game-preview-placeholder" role="img" aria-label="Apiary Command preview frame">
+          <div>
+            <div class="game-preview-placeholder__title">Apiary Command &middot; Preview</div>
+            <p class="game-preview-placeholder__sub">
+              Gameplay screenshots and trailer preview will appear here as the browser prototype launches.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="release-roadmap" class="section" aria-labelledby="roadmap-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="roadmap-heading" class="section-heading-rule">Release Roadmap</h2>
+          <p class="section-lead">
+            Three planned stages taking Apiary Command from an accessible browser prototype to desktop and mobile storefronts.
+          </p>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__step">
+            <span class="timeline__badge">Phase 1</span>
+            <h3>Browser Prototype</h3>
+            <p>
+              Initial playable version available directly in the web browser right here on slickbeefarms.com.
+            </p>
+          </li>
+
+          <li class="timeline__step">
+            <span class="timeline__badge">Phase 2</span>
+            <h3>Community Testing &amp; Polish</h3>
+            <p>
+              Expanding gameplay mechanics, refining visuals, and incorporating player feedback from early testers.
+            </p>
+          </li>
+
+          <li class="timeline__step">
+            <span class="timeline__badge">Phase 3</span>
+            <h3>Full Release</h3>
+            <p>
+              Polished, full-fledged version planned for release on <strong>Steam</strong> and the <strong>Android App Store (Google Play)</strong>.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="play-container" class="section section--surface" aria-labelledby="embed-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="embed-heading" class="section-heading-rule">Browser Build Frame</h2>
+          <p class="section-lead">
+            Dedicated responsive stage ready for the HTML5/WebGL canvas or iframe once the Phase 1 browser build is published.
+          </p>
+        </header>
+
+        <div class="embed-shell">
+          <div id="game-embed-container">
+            <div class="embed-placeholder__content">
+              <span class="section-kicker">Phase 1 Staging Frame</span>
+              <h3>Playable Browser Prototype Coming Soon</h3>
+              <p>
+                This 16:9 container is reserved for the HTML5/WebGL build of Apiary Command. Check back soon to play directly in your browser.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <span class="footer-location">Lancaster, TX</span>
+        <span class="footer-copy">&copy; 2026 Slickbee Farms. All rights reserved.</span>
+      </div>
+
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="farmers.html">About the Farmers</a></li>
+          <li><a href="apiary-command.html" aria-current="page">Apiary Command</a></li>
+          <li><a href="meadery.html">Meadery</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

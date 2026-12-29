@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet Dwight Moody and David Stafford, the team behind Slickbee Farms in Lancaster, Texas.">
+  <title>About the Farmers | Slickbee Farms</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <div class="hero-banner">
+    <img
+      class="hero-banner__img"
+      src="assets/images/sbfarmsbanner.png"
+      alt="Slickbee Farms topographic honey-gold line banner with a centered bee emblem"
+      width="1772"
+      height="592"
+      fetchpriority="high"
+    >
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="index.html">
+        <span class="site-logo__mark" aria-hidden="true"></span>
+        <span>Slickbee Farms</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="menu-button__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="farmers.html" aria-current="page">About the Farmers</a></li>
+          <li><a href="apiary-command.html">Apiary Command</a></li>
+          <li><a href="meadery.html">Meadery</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main" tabindex="-1">
+    <section class="page-intro" aria-labelledby="farmers-heading">
+      <div class="page-intro__inner">
+        <span class="section-kicker">Science &amp; Curiosity</span>
+        <h1 id="farmers-heading">About the Farmers</h1>
+        <p>
+          Slickbee Farms is driven by lifelong curiosity about insects, ecosystems, and a shared scientific foundation in biology.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="bios-heading">
+      <div class="container">
+        <h2 id="bios-heading" class="visually-hidden">Farmer Biographies</h2>
+
+        <div class="bio-stack">
+          <article class="split-card">
+            <figure class="split-card__media">
+              <div class="photo-placeholder" role="img" aria-label="Portrait placeholder for Dwight Moody">
+                <div class="photo-placeholder__inner">
+                  <span class="photo-placeholder__initials" aria-hidden="true">DM</span>
+                  <strong>Dwight Moody</strong>
+                  <span class="photo-placeholder__caption">Portrait coming soon</span>
+                </div>
+              </div>
+            </figure>
+
+            <div class="split-card__body">
+              <span class="card__tag">Founder</span>
+              <h3>Dwight Moody</h3>
+              <p class="bio-role">Founder &amp; Lead Apiarist</p>
+              <ul class="bio-list">
+                <li>
+                  Grew up around farms in South Texas. His father had a Ph.D. in Entomology and worked on the King Ranch, where Dwight helped check his traps for boll weevils and studied their patterns and habits.
+                </li>
+                <li>
+                  Has been around and interested in insects his entire life.
+                </li>
+                <li>
+                  Holds a Bachelor&rsquo;s degree from Texas A&amp;M University&ndash;Corpus Christi with a minor in Biology.
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="split-card split-card--reverse">
+            <figure class="split-card__media">
+              <div class="photo-placeholder" role="img" aria-label="Portrait placeholder for David Stafford">
+                <div class="photo-placeholder__inner">
+                  <span class="photo-placeholder__initials" aria-hidden="true">DS</span>
+                  <strong>David Stafford</strong>
+                  <span class="photo-placeholder__caption">Portrait coming soon</span>
+                </div>
+              </div>
+            </figure>
+
+            <div class="split-card__body">
+              <span class="card__tag">Leadership</span>
+              <h3>David Stafford</h3>
+              <p class="bio-role">Best Friend &amp; Second in Command</p>
+              <ul class="bio-list">
+                <li>
+                  Best friend and second in command at Slickbee Farms.
+                </li>
+                <li>
+                  Holds a Bachelor&rsquo;s degree in Biology from Texas A&amp;M University&ndash;Corpus Christi.
+                </li>
+                <li>
+                  An avid learner dedicated to understanding the world through science.
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <span class="footer-location">Lancaster, TX</span>
+        <span class="footer-copy">&copy; 2026 Slickbee Farms. All rights reserved.</span>
+      </div>
+
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="farmers.html" aria-current="page">About the Farmers</a></li>
+          <li><a href="apiary-command.html">Apiary Command</a></li>
+          <li><a href="meadery.html">Meadery</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
